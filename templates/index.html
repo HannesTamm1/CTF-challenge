@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head><title>CTF Login Demo</title></head>
+  <body>
+    <h1>Welcome to the CTF demo app</h1>
+
+    {% if user %}
+      <p>Signed in as <strong>{{ user }}</strong>.</p>
+      <p><a href="{{ url_for('logout') }}">Log out</a></p>
+      {% if is_admin %}
+        <p><a href="{{ url_for('admin') }}">Go to admin panel</a></p>
+      {% else %}
+        <p>You are a regular user. Nothing special here.</p>
+      {% endif %}
+    {% else %}
+      <p>You are not logged in. <a href="{{ url_for('login') }}">Log in</a></p>
+    {% endif %}
+
+    <hr>
+    <p>Small hint: this app sets a "remember" cookie after login.</p>
+  </body>
+</html>

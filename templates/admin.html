@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+  <head><title>Admin Panel</title></head>
+  <body>
+    <h1>Admin area</h1>
+    <p>Welcome, {{ username }} — only admins should see this.</p>
+    <pre>FLAG: {{ flag }}</pre>
+    <p><a href="{{ url_for('index') }}">Home</a></p>
+  </body>
+</html>
